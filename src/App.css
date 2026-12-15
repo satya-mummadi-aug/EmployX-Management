@@ -1,0 +1,221 @@
+
+/* =================================
+   EMPLOYEE MANAGEMENT DASHBOARD
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7fc;
+  color: #263247;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: linear-gradient(135deg, #1e40af, #2563eb) !important;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand {
+  letter-spacing: 0.5px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+  max-width: 1200px;
+}
+
+/* DASHBOARD HEADER */
+
+h2 {
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.text-muted {
+  color: #718096 !important;
+}
+
+/* BUTTONS */
+
+.btn-primary {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  border-radius: 8px;
+  padding: 9px 18px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.btn-warning,
+.btn-danger,
+.btn-secondary {
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* STATISTICS CARDS */
+
+.card {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.row .card {
+  min-height: 120px;
+  border-left: 4px solid #2563eb !important;
+}
+
+.row .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.row .card h6 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.row .card h2 {
+  color: #2563eb;
+  font-size: 30px;
+}
+
+/* EMPLOYEE TABLE CARD */
+
+.card-body {
+  padding: 25px;
+}
+
+.card-body h4 {
+  color: #1e293b;
+  font-size: 21px;
+}
+
+/* SEARCH INPUT */
+
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #dce3ed;
+  padding: 10px 12px;
+}
+
+.form-control:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* TABLE */
+
+.table {
+  margin-bottom: 0;
+}
+
+.table thead th {
+  background-color: #f1f5f9;
+  color: #475569;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 15px 12px;
+  white-space: nowrap;
+}
+
+.table tbody td {
+  padding: 15px 12px;
+  color: #475569;
+  font-size: 14px;
+}
+
+.table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f8faff;
+}
+
+/* MODAL */
+
+.modal-content {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+  background-color: #f8fafc;
+  padding: 20px;
+}
+
+.modal-title {
+  color: #1e293b;
+}
+
+.modal-body {
+  padding: 22px;
+}
+
+.modal-footer {
+  background-color: #f8fafc;
+  padding: 16px 22px;
+}
+
+/* LABELS */
+
+.form-label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .card-body {
+    padding: 16px;
+  }
+
+  .card-body > .d-flex {
+    flex-direction: column;
+    align-items: stretch !important;
+    gap: 15px;
+  }
+
+  .card-body input.form-control {
+    width: 100% !important;
+  }
+
+  .navbar {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+  }
+
+  .navbar-brand {
+    font-size: 17px !important;
+  }
+
+  .navbar .text-white {
+    font-size: 12px;
+  }
+}
