@@ -1,20 +1,105 @@
-# React + Vite
+# EmployX – Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Full Stack Employee Management System built using React.js, Java, Spring Boot, and MySQL.
 
-Currently, two official plugins are available:
+## 🚀 Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+EmployX is a full-stack web application designed to manage employee records efficiently. It provides an interactive dashboard connected to a Spring Boot REST API and MySQL database.
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Add new employees
+- View all employees
+- Edit employee details
+- Delete employee records
+- Search employees
+- Filter employees by department
+- Sort employees by salary
+- Export employee records to CSV
+- React and Spring Boot integration
+- Responsive user interface
 
-## Expanding the ESLint configuration
+## 🖥️ Application Screenshot
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![EmployX Dashboard](./src/screenshots/dashboard.png)
 
-## Application Screenshots
+## 🛠️ Technologies Used
+
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap
+- Vite
+
+### Backend
+- Java
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- REST API
+
+### Database
+- MySQL
+
+### Tools
+- Visual Studio Code
+- IntelliJ IDEA
+- MySQL Workbench
+- Postman
+- Git & GitHub
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/satya-mummadi-aug/EmployX-Management.git
+```
+
+### 2. Open the Project
+
+```bash
+cd EmployX-Management
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the application in your browser:
+
+```text
+http://localhost:5173/EmployX-Management/
+```
+
+**Note:** Start the Spring Boot backend and configure MySQL before using employee management features.
+
+## 🔗 Backend Repository
+
+[EmployX Backend – Spring Boot](https://github.com/satya-mummadi-aug/employee-management)
+
+## 👨‍💻 Developer
+
+**Satyasaipavan Mummadi**
+
+GitHub: [satya-mummadi-aug](https://github.com/satya-mummadi-aug)
+
+## 📌 Project Status
+
+Completed Full Stack Java Development Project.
+
+---
+
+⭐ If you like this project, give it a star!
 
 ![EmployX Dashboard](./src/screenshots/dashboard.png)
