@@ -17,4 +17,4 @@ If you are developing a production application, we recommend using TypeScript wi
 
 ## Application Screenshots
 
-![EmployX Dashboard](screenshots/dashboard.png)
+![EmployX Dashboard](src/screenshots/dashboard.png)
