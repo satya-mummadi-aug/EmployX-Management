@@ -1,45 +1,85 @@
 
-# Employee Management System
+# 🚀 EmployX – Employee Management System
 
-A full-stack web application to manage employee records using React, Bootstrap, Spring Boot, and MySQL.
+A modern full-stack Employee Management System built to simplify employee record management with an interactive dashboard, analytics, and powerful employee management features.
 
-## Technologies Used
+## 📌 Project Overview
 
-### Frontend
-- React.js
-- Bootstrap 5
-- HTML
-- CSS
-- JavaScript
-- Recharts
+EmployX is a full-stack web application developed using React.js, Bootstrap 5, Java Spring Boot, and MySQL.
 
-### Backend
-- Java
-- Spring Boot
-- Spring Data JPA
-- REST API
+It allows users to efficiently manage employee information, track department details, analyze salary statistics, and visualize workforce data through interactive charts.
 
-### Database
-- MySQL
+## ✨ Key Features
 
-## Features
-
-- Add Employee
+### 👨‍💼 Employee Management
+- Add New Employees
 - View Employee Details
-- Update Employee
-- Delete Employee
+- Update Employee Information
+- Delete Employee Records
 - Search Employees
 - Filter by Department
 - Sort by Salary
 - Pagination
-- Export Employee Data to CSV
+
+### 📊 Dashboard & Analytics
 - Dashboard Statistics
 - Department-wise Employee Count
 - Salary Statistics
 - Department-wise Pie Chart
 - Employee Salary Bar Chart
 
-## Backend API
+### 📁 Data Management
+- Export Employee Data to CSV
+- REST API Integration
+- MySQL Database Connectivity
+
+## 🛠️ Technologies Used
+
+### Frontend
+- React.js
+- Bootstrap 5
+- HTML5
+- CSS3
+- JavaScript
+- Recharts
+- Vite
+
+### Backend
+- Java
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- REST API
+- Maven
+
+### Database
+- MySQL
+
+### Development Tools
+- Visual Studio Code
+- IntelliJ IDEA
+- MySQL Workbench
+- Postman
+- Git & GitHub
+
+## 📂 Project Architecture
+
+```text
+EmployX/
+│
+├── employee-management/
+│   ├── src/
+│   ├── pom.xml
+│   └── README.md
+│
+└── employee-management-frontend/
+    ├── src/
+    ├── public/
+    ├── package.json
+    └── README.md
+```
+
+## 🔗 Backend API Endpoints
 
 Base URL: `http://localhost:8081/api/employees`
 
@@ -51,20 +91,62 @@ Base URL: `http://localhost:8081/api/employees`
 | PUT | /api/employees/{id} | Update employee |
 | DELETE | /api/employees/{id} | Delete employee |
 
-## How to Run
+## ⚙️ Installation & Setup
 
-### Backend
-1. Open the Spring Boot project.
-2. Configure MySQL in `application.properties`.
-3. Create database `employee_management`.
-4. Run `EmployeeManagementApplication.java`.
+### 1. Clone the Frontend Repository
 
-### Frontend
-1. Open the frontend folder.
-2. Run `npm install`.
-3. Run `npm run dev`.
-4. Open `http://localhost:5173`.
+```bash
+git clone https://github.com/satya-mummadi-aug/EmployX-Management.git
+```
 
-## Developer
+### 2. Clone the Backend Repository
 
-Satyasaipavan Mummadi
+```bash
+git clone https://github.com/satya-mummadi-aug/employee-management.git
+```
+
+### 3. Configure MySQL
+
+- Start MySQL Server.
+- Create database `employee_management`.
+- Configure database username and password in `application.properties`.
+
+### 4. Run Backend
+
+Open the backend project in your IDE and run:
+
+`EmployeeManagementApplication.java`
+
+### 5. Run Frontend
+
+Open the frontend folder in VS Code.
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open in browser:
+
+`http://localhost:5173`
+
+## 👨‍💻 Developer
+
+**Satyasaipavan Mummadi**
+
+GitHub: [satya-mummadi-aug](https://github.com/satya-mummadi-aug)
+
+## 📌 Project Status
+
+Developed as a Full Stack Java Development Project.
+
+---
+
+⭐ If you like this project, don't forget to star the repository!
