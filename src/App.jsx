@@ -14,7 +14,6 @@ import {
   Legend,
 } from 'recharts'
 import './App.css'
-
 const API_URL = 'http://localhost:8081/api/employees'
 const EMPLOYEES_PER_PAGE = 5
 
