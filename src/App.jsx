@@ -14,7 +14,7 @@ import {
   Legend,
 } from 'recharts'
 import './App.css'
-const API_URL = 'https://express-fact-clark-phrases.trycloudflare.com/api/employees'
+const API_URL = 'https://pike-air-grande-forming.trycloudflare.com/api/employees'
 const EMPLOYEES_PER_PAGE = 5
 
 const CHART_COLORS = [
