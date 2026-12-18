@@ -14,8 +14,8 @@ import {
   Legend,
 } from 'recharts'
 import './App.css'
-const API_URL = 'https://employee-management-1-tp24.onrender.com/api/employees'const EMPLOYEES_PER_PAGE = 5
-
+const API_URL = 'https://employee-management-1-tp24.onrender.com/api/employees';
+const EMPLOYEES_PER_PAGE = 5;
 const CHART_COLORS = [
   '#0d6efd',
   '#198754',
