@@ -1,54 +1,41 @@
 # EmployX – Employee Management System
 
-A modern and responsive Full Stack Employee Management System built using React.js, Java, Spring Boot, and MySQL.
+A modern, responsive Full Stack Employee Management System built using React.js, Java, Spring Boot, and MySQL.
 
-## 🚀 Project Overview
+## 🚀 Live Demo
+
+**Frontend:** https://employx-management.onrender.com
+
+**Backend API:** https://employee-management-1-tp24.onrender.com/api/employees
+
+## 📌 Project Overview
 
 EmployX is a full-stack web application designed to manage employee records efficiently. It provides an interactive dashboard connected to a Spring Boot REST API and MySQL database.
 
 ## ✨ Features
 
-- Add new employees
-- View all employees
-- Edit employee details
-- Delete employee records
+- Add, view, update, and delete employee records
 - Search employees
 - Filter employees by department
 - Sort employees by salary
 - Export employee records to CSV
-- React and Spring Boot integration
+- Interactive dashboard with charts
 - Responsive user interface
+- React and Spring Boot integration
 
 ## 🖥️ Application Screenshot
 
-![EmployX Dashboard](./src/screenshots/dashboard.png)
+![EmployX Dashboard](src/screenshots/dashboard.png)
 
 ## 🛠️ Technologies Used
 
-### Frontend
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Bootstrap
-- Vite
+**Frontend:** React.js, JavaScript, HTML5, CSS3, Bootstrap, Vite
 
-### Backend
-- Java
-- Spring Boot
-- Spring Data JPA
-- Hibernate
-- REST API
+**Backend:** Java, Spring Boot, Spring Data JPA, Hibernate, REST API
 
-### Database
-- MySQL
+**Database:** MySQL
 
-### Tools
-- Visual Studio Code
-- IntelliJ IDEA
-- MySQL Workbench
-- Postman
-- Git & GitHub
+**Tools:** VS Code, IntelliJ IDEA, MySQL Workbench, Postman, Git & GitHub
 
 ## ⚙️ Installation & Setup
 
@@ -76,30 +63,24 @@ npm install
 npm run dev
 ```
 
-Open the application in your browser:
-
-```text
-http://localhost:5173/EmployX-Management/
-```
+Open: http://localhost:5173/EmployX-Management/
 
 **Note:** Start the Spring Boot backend and configure MySQL before using employee management features.
 
 ## 🔗 Backend Repository
 
-[EmployX Backend – Spring Boot](https://github.com/satya-mummadi-aug/employee-management)
+https://github.com/satya-mummadi-aug/employee-management
 
 ## 👨‍💻 Developer
 
-**Satyasaipavan Mummadi**
+**Mummadi Satya Sai Pavan**
 
-GitHub: [satya-mummadi-aug](https://github.com/satya-mummadi-aug)
+GitHub: https://github.com/satya-mummadi-aug
 
 ## 📌 Project Status
 
-Completed Full Stack Java Development Project.
+Completed – Full Stack Java Development Project.
 
 ---
 
 ⭐ If you like this project, give it a star!
-
-![EmployX Dashboard](./src/screenshots/dashboard.png)
